@@ -11,10 +11,11 @@ https://www.youtube.com/watch?v=DHbLBTRpTWM
 5. Install python libary for LCD Discplay: `pi@craftbeerpi:~ $ sudo pip3 install RPLCD`
 6. Read the manual fpr PRLCD: [https://rplcd.readthedocs.io/en/stable/installation.html#from-pypi](https://rplcd.readthedocs.io/en/stable/installation.html#from-pypi)
 
-
-`#!/usr/bin/python`
-`from RPLCD.i2c import CharLCD`
+7. Sample Code
 ```
+#!/usr/bin/python
+from RPLCD.i2c import CharLCD
+
 # LCD-Adresse
 lcd = CharLCD('PCF8574', 0x27)
 lcd.write_string('Raspberry Pi HD44780')
