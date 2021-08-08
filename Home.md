@@ -9,3 +9,4 @@ https://www.youtube.com/watch?v=DHbLBTRpTWM
 3. Check the adress of the LCD-Display: `pi@craftbeerpi:~ $ sudo i2cdetect -y 1`
 4. Install python libary for i2c: `pi@craftbeerpi:~ $ sudo apt-get install python-smbus`
 5. Install python libary for LCD Discplay: `pi@craftbeerpi:~ $ sudo pip3 install RPLCD`
+6. Read the manual fpr PRLCD: [https://rplcd.readthedocs.io/en/stable/installation.html#from-pypi](https://rplcd.readthedocs.io/en/stable/installation.html#from-pypi)
