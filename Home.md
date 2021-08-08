@@ -12,10 +12,9 @@ https://www.youtube.com/watch?v=DHbLBTRpTWM
 6. Read the manual fpr PRLCD: [https://rplcd.readthedocs.io/en/stable/installation.html#from-pypi](https://rplcd.readthedocs.io/en/stable/installation.html#from-pypi)
 
 
-`#!/usr/bin/python
-
-from RPLCD.i2c import CharLCD
-
+`#!/usr/bin/python`
+`from RPLCD.i2c import CharLCD`
+```
 # LCD-Adresse
 lcd = CharLCD('PCF8574', 0x27)
 lcd.write_string('Raspberry Pi HD44780')
@@ -24,4 +23,5 @@ smiley = (0b00000, 0b01010, 0b01010, 0b00000, 0b10001, 0b10001, 0b01110, 0b00000
 lcd.create_char(0, smiley)
 
 lcd.cursor_pos = (2, 0)
-lcd.write_string('Hallo Markus \x00')`
+lcd.write_string('Hallo Markus \x00')
+```
