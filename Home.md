@@ -3,5 +3,7 @@ Welcome to the CraftBeerPi wiki!
 LCD_Display Video:
 https://www.youtube.com/watch?v=DHbLBTRpTWM
 
-
-Detect i2c-module with: 'sudo i2cdetect -y 1' 
+### Setup I2C
+1. Enable i2C-Bus in `pi@craftbeerpi:~ $ sudo raspi-config`
+2. Install i2c-tools with: `pi@craftbeerpi:~ $ sudo apt-get install i2c-tools`
+3. Check the adress of the LCD-Display: `pi@craftbeerpi:~ $ sudo i2cdetect -y 1` 
