@@ -4,4 +4,4 @@ LCD_Display Video:
 https://www.youtube.com/watch?v=DHbLBTRpTWM
 
 
-Detect i2c-module with: sudo i2cdetect -y 1 
+Detect i2c-module with: 'sudo i2cdetect -y 1' 
